@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>数据与来源 · 衡 MERIDIAN 世界统计图鉴</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <div class="dateline"><span>第 1 卷 · 2026 年 11 月刊</span><span>数据来源：世界银行 WDI（观测年份逐项标注）</span><span>纯静态 · 零网络请求</span></div>
+  <h1>衡 <span class="dot">·</span> MERIDIAN</h1>
+  <div class="sub">世 界 统 计 图 鉴 — THE WORLD, MEASURED.</div>
+</header>
+<nav class="main"><a href="index.html">总览</a><a href="countries.html">国别</a><a href="indicators.html">指标</a><a href="compare.html">对勘</a><a href="data.html" class=on>出处</a></nav>
+
+<p class="kicker">出处 · DATA &amp; METHOD</p>
+<h2 class="sec">数据与来源</h2>
+<h3 class="blk">数据集清单</h3>
+<div class="tblwrap"><table><tr><th>数据集</th><th>机构</th><th>本刊用法</th><th>许可</th></tr>
+<tr><td>World Development Indicators（WDI）</td><td>世界银行</td><td>全部指标与十年序列、世界与大洲聚合行；2026-11-28 经官方 API 拉取</td><td>CC BY 4.0</td></tr>
+<tr><td>World Population Prospects 2024（WPP）</td><td>联合国人口司</td><td>原定用于五岁年龄组人口金字塔；本版未能取得其数据文件，故未采用、未拼凑，年龄结构改用 WDI 三段占比</td><td>—</td></tr>
+<tr><td>World Economic Outlook（WEO）</td><td>国际货币基金组织</td><td>仅用于对主要 GDP 数字做交叉核对，不引入其数据、不拼序列</td><td>—</td></tr></table></div>
+<h3 class="blk">方法</h3>
+<p class="note">每个数字以 [观测年份, 数值] 成对保存，页面逐项标注年份；每条序列只有一个主来源。全球头条与大洲总览直接采用 WDI 的世界/区域聚合行，不做手工加总。国家索引的入选门槛是七项核心指标全部有真实观测值（字段完整断言）；深做 8 国另有十年序列与五大领域细表。国家页与指标页全部由同一份数据文件（assets/data.js）生成与驱动，不存在第二份口径。</p>
+<h3 class="blk">缺失与红线</h3>
+<p class="note">六禁令：不用 AI 估算、不插值、不以 0 补空、不以旧数据冒充最新、年份不一致分别标注、单位不同禁止比较。另有三条红线：数据发布年份不等于观测年份，页面只标观测年份；WDI 与 WPP 的人口序列不得无说明拼接；排名必须同时标明年份、单位与口径。缺失项一律明示「暂无可用观测数据」——例如中国的中学入学率、高收入国家的成人识字率，WDI 中确无近年观测，本刊照实留空标注。</p>
+<h3 class="blk">导出</h3>
+<p class="note">20 国核心指标表可导出为 CSV（UTF-8 带 BOM，Excel 可直接打开），含数值与年份两套列。</p>
+<p><button class="btn" id="btn-csv">导出 CSV（20 国核心指标）</button></p>
+
+<footer>
+  <div class="cols">
+    <div><h4>关于本刊</h4>「衡 · MERIDIAN」是一本在线统计年鉴：20 国入索引、8 国深做，每个数字都标来源与观测年份。设计、文字与排版均为原创。</div>
+    <div><h4>数据来源</h4>世界银行 World Development Indicators（CC BY 4.0），2026-11-28 经官方 API 拉取；全球与大洲数字用 WDI 聚合行。人口结构所需的联合国 WPP 五岁组数据本版未能取得，年龄结构以 WDI 三段占比呈现。</div>
+    <div><h4>纪律</h4>不估算、不插值、不以 0 补空、不以旧充新；年份不一致分别标注；缺失即明示「暂无可用观测数据」。详见<a href="data.html">出处页</a>。</div>
+  </div>
+</footer>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

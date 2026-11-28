@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国家对勘 · 衡 MERIDIAN 世界统计图鉴</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <div class="dateline"><span>第 1 卷 · 2026 年 11 月刊</span><span>数据来源：世界银行 WDI（观测年份逐项标注）</span><span>纯静态 · 零网络请求</span></div>
+  <h1>衡 <span class="dot">·</span> MERIDIAN</h1>
+  <div class="sub">世 界 统 计 图 鉴 — THE WORLD, MEASURED.</div>
+</header>
+<nav class="main"><a href="index.html">总览</a><a href="countries.html">国别</a><a href="indicators.html">指标</a><a href="compare.html" class=on>对勘</a><a href="data.html">出处</a></nav>
+
+<p class="kicker">对勘 · COMPARE</p>
+<h2 class="sec">国家对勘</h2>
+<p class="note">一次只比一个指标、2–3 个国家：上表是各国最新观测值（年份各自标注）；趋势图只取共同年份（commonYears）绘制，不混年比。预置中国 vs 美国，可任意改选。</p>
+<div class="tools">
+  <label>国家甲 <select id="cmp-a"></select></label>
+  <label>国家乙 <select id="cmp-b"></select></label>
+  <label>国家丙（可空） <select id="cmp-c"><option value="">—</option></select></label>
+  <label>指标 <select id="cmp-ind"></select></label>
+</div>
+<div id="cmp-table"></div>
+<div class="chart"><div class="ct">共同年份趋势</div><div id="cmp-chart"></div><div class="cs" id="cmp-note"></div></div>
+<p class="src">数据：世界银行 WDI；十年序列覆盖深做 8 国（中、美、印、日、德、英、法、巴），其余国家只有最新观测值入表。</p>
+
+<footer>
+  <div class="cols">
+    <div><h4>关于本刊</h4>「衡 · MERIDIAN」是一本在线统计年鉴：20 国入索引、8 国深做，每个数字都标来源与观测年份。设计、文字与排版均为原创。</div>
+    <div><h4>数据来源</h4>世界银行 World Development Indicators（CC BY 4.0），2026-11-28 经官方 API 拉取；全球与大洲数字用 WDI 聚合行。人口结构所需的联合国 WPP 五岁组数据本版未能取得，年龄结构以 WDI 三段占比呈现。</div>
+    <div><h4>纪律</h4>不估算、不插值、不以 0 补空、不以旧充新；年份不一致分别标注；缺失即明示「暂无可用观测数据」。详见<a href="data.html">出处页</a>。</div>
+  </div>
+</footer>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/charts.js"></script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

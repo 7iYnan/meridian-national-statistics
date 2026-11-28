@@ -1,0 +1,109 @@
+/* 衡 · MERIDIAN 世界统计图鉴 —— 数据报纸风样式（自有设计，无外部资源） */
+:root{
+  --paper:#F1EDE3; --paper2:#EAE4D3; --ink:#222321; --ink2:#4A463C;
+  --red:#B94736; --blue:#172B3A; --grey:#A4A092; --green:#65877B;
+  --line:#C9C2AE; --card:#F8F5EC;
+  --serif:Georgia,"Times New Roman","Songti SC","STSong","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:var(--red);text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px 40px}
+
+/* 刊头 */
+.masthead{border-bottom:4px double var(--ink);padding:22px 0 10px;text-align:center}
+.masthead .dateline{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);border-bottom:1px solid var(--line);padding-bottom:6px;margin-bottom:12px}
+.masthead h1{font-family:var(--serif);font-size:52px;letter-spacing:.14em;font-weight:700;line-height:1.1}
+.masthead h1 .dot{color:var(--red)}
+.masthead .sub{font-family:var(--serif);font-style:italic;color:var(--ink2);margin-top:4px;font-size:15px;letter-spacing:.28em}
+nav.main{display:flex;flex-wrap:wrap;gap:2px;justify-content:center;border-bottom:2px solid var(--ink);padding:8px 0;margin-bottom:20px}
+nav.main a{padding:5px 14px;font-size:14px;color:var(--ink);border-right:1px solid var(--line)}
+nav.main a:last-child{border-right:none}
+nav.main a.on{color:var(--red);font-weight:700}
+nav.main a:hover{color:var(--red);text-decoration:none;background:var(--paper2)}
+
+/* 通用标题 */
+h2.sec{font-family:var(--serif);font-size:24px;border-bottom:2px solid var(--ink);padding-bottom:5px;margin:26px 0 12px;display:flex;justify-content:space-between;align-items:baseline}
+h2.sec .more{font-size:13px;font-family:var(--sans)}
+h3.blk{font-family:var(--serif);font-size:18px;margin:18px 0 8px;border-left:5px solid var(--red);padding-left:9px}
+p.note{color:var(--ink2);font-size:13px}
+.src{font-size:12px;color:var(--ink2)}
+.num{font-variant-numeric:tabular-nums}
+
+/* 头条数字带 */
+.band{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:2px solid var(--ink);background:var(--card)}
+.band .cell{padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.band .cell:nth-child(3n){border-right:none}
+.band .cell:nth-last-child(-n+3){border-bottom:none}
+.band .k{font-size:13px;color:var(--ink2);letter-spacing:.12em}
+.band .v{font-family:var(--serif);font-size:34px;font-weight:700;line-height:1.15;color:var(--ink)}
+.band .v em{font-style:normal;color:var(--red)}
+.band .y{font-size:12px;color:var(--ink2)}
+
+/* 表格 */
+table{width:100%;border-collapse:collapse;font-size:14px;background:var(--card)}
+th{font-family:var(--serif);text-align:left;border-bottom:2px solid var(--ink);padding:7px 9px;font-size:13px;letter-spacing:.05em}
+td{border-bottom:1px solid var(--line);padding:6px 9px;font-variant-numeric:tabular-nums}
+td.r,th.r{text-align:right}
+tr:hover td{background:var(--paper2)}
+table .yr{color:var(--ink2);font-size:12px}
+
+/* 卡片阵列 */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:12px 0}
+.card{border:1px solid var(--ink);background:var(--card);padding:12px 14px}
+.card .k{font-size:12px;color:var(--ink2);letter-spacing:.1em}
+.card .v{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.2}
+.card .y{font-size:12px;color:var(--ink2)}
+.card.hot{border-top:5px solid var(--red)}
+
+/* 图表 */
+.chart{border:1px solid var(--line);background:var(--card);padding:12px 14px;margin:10px 0}
+.chart .ct{font-family:var(--serif);font-size:16px;margin-bottom:4px}
+.chart svg{width:100%;height:auto;display:block}
+.chart .cs{font-size:12px;color:var(--ink2);margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.legend{font-size:12px;color:var(--ink2);margin-top:2px}
+.legend b{display:inline-block;width:10px;height:10px;margin:0 4px 0 10px;vertical-align:-1px}
+
+/* 年龄结构条 */
+.agebar{display:flex;height:30px;border:1px solid var(--ink);overflow:hidden;margin:6px 0 2px}
+.agebar div{display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;min-width:0;overflow:hidden;white-space:nowrap}
+.agebar .a0{background:var(--green)} .agebar .a1{background:var(--blue)} .agebar .a2{background:var(--red)}
+
+/* 工具条（搜索/选择） */
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.tools input[type=search],.tools select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+button.btn{font:inherit;font-size:14px;padding:7px 16px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);cursor:pointer}
+button.btn:hover{background:var(--red);border-color:var(--red)}
+button.btn.ghost{background:transparent;color:var(--ink)}
+button.btn.ghost:hover{color:var(--red);border-color:var(--red)}
+
+/* 页脚 */
+footer{border-top:4px double var(--ink);margin-top:34px;padding-top:12px;font-size:12.5px;color:var(--ink2)}
+footer .cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+footer h4{font-family:var(--serif);color:var(--ink);font-size:14px;margin-bottom:5px}
+.miss{color:var(--grey);font-style:italic}
+.kicker{font-size:12px;letter-spacing:.3em;color:var(--red);font-weight:700}
+.lede{font-size:16px;line-height:1.7}
+.lede::first-letter{font-family:var(--serif);font-size:30px;color:var(--red);font-weight:700}
+
+/* 手机端 */
+@media (max-width:760px){
+  .masthead h1{font-size:34px}
+  .masthead .dateline{flex-direction:column;gap:2px;text-align:center}
+  .band{grid-template-columns:1fr 1fr}
+  .band .cell{border-right:1px solid var(--line)}
+  .band .cell:nth-child(2n){border-right:none}
+  .band .cell:nth-last-child(-n+3){border-bottom:1px solid var(--line)}
+  .band .cell:nth-last-child(-n+2){border-bottom:none}
+  .band .v{font-size:26px}
+  .cards{grid-template-columns:1fr 1fr}
+  .grid2{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .tblwrap{overflow-x:auto}
+  td,th{padding:5px 6px;font-size:13px}
+  nav.main a{padding:5px 9px;font-size:13px}
+}
